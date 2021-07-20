@@ -1,0 +1,1 @@
+Welcome to the ForgedCurse wiki! Here you can find documentation for the API. If you would like to make your own wrapper, you can find the endpoints on this website https://curseforgeapi.docs.apiary.io/.
